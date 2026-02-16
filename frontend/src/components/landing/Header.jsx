@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { Menu, X, LogIn } from 'lucide-react';
 import { Button } from '../ui/button';
 
 const Header = () => {
+  const navigate = useNavigate();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -33,7 +35,7 @@ const Header = () => {
   return (
     <header 
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-transparent'
+        isScrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-white/90 backdrop-blur-sm'
       }`}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -48,20 +50,28 @@ const Header = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden lg:flex items-center space-x-6">
             {navLinks.map((link) => (
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
-                className="text-gray-700 hover:text-[#ff8219] font-medium transition-colors duration-200"
+                className="text-gray-700 hover:text-[#ff8219] font-medium transition-colors duration-200 text-sm"
               >
                 {link.label}
               </button>
             ))}
           </nav>
 
-          {/* CTA Button - Desktop */}
-          <div className="hidden md:block">
+          {/* CTA Buttons - Desktop */}
+          <div className="hidden lg:flex items-center space-x-3">
+            <Button 
+              variant="outline"
+              className="border-2 border-gray-300 text-gray-700 hover:border-[#37648c] hover:text-[#37648c] hover:bg-[#37648c]/5 font-medium px-5 py-2 rounded-lg transition-all duration-300"
+              onClick={() => navigate('/login')}
+            >
+              <LogIn className="w-4 h-4 mr-2" />
+              Entrar
+            </Button>
             <Button 
               className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-6 py-2 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg"
               onClick={() => window.open('https://wa.me/5511999999999', '_blank')}
@@ -72,7 +82,7 @@ const Header = () => {
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+            className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (
@@ -85,7 +95,7 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="md:hidden pb-6 animate-in slide-in-from-top duration-300">
+          <div className="lg:hidden pb-6 animate-in slide-in-from-top duration-300">
             <nav className="flex flex-col space-y-4">
               {navLinks.map((link) => (
                 <button
@@ -96,12 +106,28 @@ const Header = () => {
                   {link.label}
                 </button>
               ))}
-              <Button 
-                className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold w-full mt-4"
-                onClick={() => window.open('https://wa.me/5511999999999', '_blank')}
-              >
-                Falar no WhatsApp
-              </Button>
+              <div className="pt-2 space-y-3">
+                <Button 
+                  variant="outline"
+                  className="w-full border-2 border-gray-300 text-gray-700 hover:border-[#37648c] hover:text-[#37648c] font-medium"
+                  onClick={() => {
+                    navigate('/login');
+                    setIsMobileMenuOpen(false);
+                  }}
+                >
+                  <LogIn className="w-4 h-4 mr-2" />
+                  Entrar
+                </Button>
+                <Button 
+                  className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold w-full"
+                  onClick={() => {
+                    window.open('https://wa.me/5511999999999', '_blank');
+                    setIsMobileMenuOpen(false);
+                  }}
+                >
+                  Falar no WhatsApp
+                </Button>
+              </div>
             </nav>
           </div>
         )}
