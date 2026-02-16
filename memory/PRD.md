@@ -63,6 +63,14 @@ Landing page profissional para o VaiTerPlay com:
 - ✅ Rota /login configurada
 - ✅ Navegação entre landing page e login funcionando
 
+**Atualizações (16/02/2026 - Fase 3):**
+- ✅ Informações de pagamento flexível adicionadas
+- ✅ Hero section: bullet point sobre pagamento online ou presencial
+- ✅ Features: card de pagamento atualizado
+- ✅ Pricing: banner destacando flexibilidade de pagamento
+- ✅ Benefits: benefício de organização financeira atualizado
+- ✅ FAQ: pergunta sobre como funciona o pagamento adicionada
+
 **Customizações de Design:**
 - `/frontend/src/index.css` - Cores CSS variables atualizadas para VTP
 - `/frontend/src/App.css` - Estilos customizados (scroll behavior, transitions, scrollbar)
