@@ -63,6 +63,20 @@ const Problem = () => {
             );
           })}
         </div>
+
+        {/* CTA Button */}
+        <div className="text-center mt-12">
+          <Button 
+            size="lg"
+            className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+          >
+            Quero uma solução para isso
+          </Button>
+          <p className="mt-4 text-sm text-gray-500">
+            Veja como o VTP resolve esses problemas
+          </p>
+        </div>
       </div>
     </section>
   );

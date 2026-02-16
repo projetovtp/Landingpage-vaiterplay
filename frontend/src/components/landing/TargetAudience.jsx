@@ -1,5 +1,7 @@
 import React from 'react';
 import { Badge } from '../ui/badge';
+import { Button } from '../ui/button';
+import { CheckCircle } from 'lucide-react';
 
 const TargetAudience = () => {
   const audiences = [
@@ -64,6 +66,28 @@ const TargetAudience = () => {
                 {audience}
               </Badge>
             ))}
+          </div>
+
+          {/* CTA Section */}
+          <div className="mt-12 text-center">
+            <div className="bg-white rounded-2xl p-8 shadow-lg border-2 border-[#37648c]/20">
+              <div className="flex items-center justify-center mb-4">
+                <CheckCircle className="w-8 h-8 text-[#ff8219] mr-3" />
+                <h3 className="text-2xl font-bold text-gray-900">
+                  Sua quadra se encaixa perfeitamente
+                </h3>
+              </div>
+              <p className="text-gray-600 mb-6 text-lg">
+                Independente do tipo ou tamanho, o VTP foi feito para facilitar sua gestão
+              </p>
+              <Button 
+                size="lg"
+                className="bg-[#37648c] hover:bg-[#2d5070] text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+                onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+              >
+                Agendar demonstração personalizada
+              </Button>
+            </div>
           </div>
         </div>
       </div>

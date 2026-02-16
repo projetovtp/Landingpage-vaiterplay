@@ -1,5 +1,6 @@
 import React from 'react';
 import { MessageCircle, LayoutDashboard, Zap } from 'lucide-react';
+import { Button } from '../ui/button';
 
 const HowItWorks = () => {
   const steps = [
@@ -96,6 +97,20 @@ const HowItWorks = () => {
               </div>
             );
           })}
+        </div>
+
+        {/* CTA Section */}
+        <div className="text-center mt-16 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-700 mb-6">
+            Pronto para simplificar a gestão da sua quadra?
+          </p>
+          <Button 
+            size="lg"
+            className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+          >
+            Solicitar demonstração gratuita
+          </Button>
         </div>
       </div>
     </section>

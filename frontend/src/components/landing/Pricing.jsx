@@ -1,5 +1,6 @@
 import React from 'react';
-import { Check, DollarSign } from 'lucide-react';
+import { Check, DollarSign, ArrowRight } from 'lucide-react';
+import { Button } from '../ui/button';
 
 const Pricing = () => {
   return (
@@ -119,6 +120,24 @@ const Pricing = () => {
                 Transparente, simples de entender e fácil de controlar
               </span>
             </div>
+          </div>
+
+          {/* CTA Section */}
+          <div className="mt-12 bg-gradient-to-r from-[#ff8219]/10 to-[#37648c]/10 rounded-2xl p-8 text-center border border-[#ff8219]/20">
+            <h3 className="text-2xl font-bold text-gray-900 mb-3">
+              Modelo de cobrança justo para o seu negócio
+            </h3>
+            <p className="text-gray-600 mb-6 text-lg">
+              Sem compromisso, sem mensalidade fixa. Comece hoje e pague apenas pelo que usar.
+            </p>
+            <Button 
+              size="lg"
+              className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+              onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+            >
+              Solicitar proposta personalizada
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </Button>
           </div>
         </div>
       </div>

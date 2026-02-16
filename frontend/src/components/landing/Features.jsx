@@ -9,6 +9,10 @@ import {
   Eye,
   FileText
 } from 'lucide-react';
+import { Button } from '../ui/button';
+
+// Import missing icon
+import { LayoutDashboard } from 'lucide-react';
 
 const Features = () => {
   const features = [
@@ -103,6 +107,18 @@ const Features = () => {
               </div>
             );
           })}
+        </div>
+
+        {/* CTA Button */}
+        <div className="text-center mt-12">
+          <Button 
+            size="lg"
+            variant="outline"
+            className="border-2 border-[#ff8219] text-[#ff8219] hover:bg-[#ff8219] hover:text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105"
+            onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
+          >
+            Ver o VTP em ação
+          </Button>
         </div>
       </div>
     </section>
