@@ -7,12 +7,10 @@ import {
   Zap, 
   Grid3x3,
   Eye,
-  FileText
+  FileText,
+  LayoutDashboard
 } from 'lucide-react';
 import { Button } from '../ui/button';
-
-// Import missing icon
-import { LayoutDashboard } from 'lucide-react';
 
 const Features = () => {
   const features = [
