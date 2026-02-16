@@ -41,7 +41,7 @@ Landing page profissional para o VaiTerPlay com:
 ### ✅ Fase 1 - Frontend com Mock (16/02/2026)
 
 **Componentes Criados:**
-1. `/frontend/src/components/landing/Header.jsx` - Navegação responsiva com scroll suave
+1. `/frontend/src/components/landing/Header.jsx` - Navegação responsiva com scroll suave + botão Entrar
 2. `/frontend/src/components/landing/Hero.jsx` - Hero section com CTAs e imagem
 3. `/frontend/src/components/landing/Problem.jsx` - 4 cards de problemas
 4. `/frontend/src/components/landing/HowItWorks.jsx` - 3 passos com alternância de layout
@@ -53,7 +53,15 @@ Landing page profissional para o VaiTerPlay com:
 10. `/frontend/src/components/landing/ContactForm.jsx` - Formulário com validação
 11. `/frontend/src/components/landing/Footer.jsx` - Links e informações de contato
 12. `/frontend/src/pages/Home.jsx` - Página principal agregando todos os componentes
-13. `/frontend/src/mock/landingMock.js` - Mock para salvar formulários no localStorage
+13. `/frontend/src/pages/Login.jsx` - Página de login para gestores com validação
+14. `/frontend/src/mock/landingMock.js` - Mock para salvar formulários no localStorage
+
+**Atualizações (16/02/2026 - Fase 2):**
+- ✅ Botão "Entrar" adicionado no header
+- ✅ Header redesenhado com melhor organização (2 CTAs visíveis)
+- ✅ Página de login completa para área do gestor
+- ✅ Rota /login configurada
+- ✅ Navegação entre landing page e login funcionando
 
 **Customizações de Design:**
 - `/frontend/src/index.css` - Cores CSS variables atualizadas para VTP
@@ -61,10 +69,13 @@ Landing page profissional para o VaiTerPlay com:
 - `/frontend/src/App.js` - Rotas atualizadas com Toaster
 
 **Funcionalidades Mock:**
-- Formulário salva no localStorage (veja em localStorage.vtp_submissions)
-- Toast de confirmação após envio
+- Formulário de contato salva no localStorage (veja em localStorage.vtp_submissions)
+- Login salva sessão no localStorage (veja em localStorage.vtp_session)
+- Toast de confirmação após envio e login
 - Validação de campos obrigatórios
 - Navegação smooth scroll entre seções
+- Toggle de visibilidade de senha
+- Checkbox "Lembrar-me"
 
 **Imagens Selecionadas:**
 - 9 imagens profissionais via vision_expert_agent
@@ -90,8 +101,12 @@ Landing page profissional para o VaiTerPlay com:
 ### P0 - Crítico (Próximas Tarefas)
 - [ ] Implementar backend FastAPI
 - [ ] Criar modelo MongoDB para leads (nome, whatsapp, quadra, cidade)
-- [ ] API POST /api/leads para receber formulário
-- [ ] Integrar frontend com backend (remover mock)
+- [ ] Criar modelo MongoDB para usuários/gestores (email, senha hash, perfil)
+- [ ] API POST /api/leads para receber formulário de contato
+- [ ] API POST /api/auth/login para autenticação
+- [ ] API POST /api/auth/register para cadastro de novos gestores
+- [ ] Integrar frontend com backend (remover mocks)
+- [ ] Criar dashboard básico após login
 
 ### P1 - Importante
 - [ ] Enviar notificação WhatsApp quando lead for capturado
