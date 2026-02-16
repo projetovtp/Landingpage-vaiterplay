@@ -123,7 +123,4 @@ const Features = () => {
   );
 };
 
-// Import missing icon
-import { LayoutDashboard } from 'lucide-react';
-
 export default Features;
