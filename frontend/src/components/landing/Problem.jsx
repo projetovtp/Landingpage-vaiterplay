@@ -1,5 +1,6 @@
 import React from 'react';
 import { AlertCircle, Calendar, DollarSign, MessageSquare } from 'lucide-react';
+import { Button } from '../ui/button';
 
 const Problem = () => {
   const problems = [
