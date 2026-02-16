@@ -32,13 +32,13 @@ const Hero = () => {
 
             <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
               Agende quadras pelo{' '}
-              <span className="text-[#ff8219]">WhatsApp</span>.{' '}
-              <span className="text-[#37648c]">Sem planilhas</span>.{' '}
-              <span className="text-[#f5c800]">Sem confusão</span>.
+              <span className="text-[#f5c800]">WhatsApp</span>,{' '}
+              <span className="text-[#37648c]">Sem planilhas</span>,{' '}
+              <span className="text-[#ff8219]">Sem confusão</span>
             </h1>
 
             <p className="text-xl text-gray-600 leading-relaxed">
-              O VaiTerPlay (VTP) é o jeito mais simples de gerenciar reservas da sua quadra: automatiza agendamentos, organiza sua operação e melhora o atendimento direto pelo WhatsApp, tudo em um único sistema.
+              O VaiTerPlay é o jeito mais simples de gerenciar reservas da sua quadra: automatiza agendamentos, organiza sua operação e melhora o atendimento direto pelo WhatsApp, tudo em um único sistema.
             </p>
 
             {/* Benefits Bullets */}
@@ -60,7 +60,7 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button 
                 size="lg"
-                className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+                className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-4 sm:px-8 py-4 sm:py-6 text-base sm:text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl w-full sm:w-auto"
                 onClick={scrollToContact}
               >
                 Quero ver uma demonstração
@@ -68,7 +68,7 @@ const Hero = () => {
               <Button 
                 size="lg"
                 variant="outline"
-                className="border-2 border-[#37648c] text-[#37648c] hover:bg-[#37648c] hover:text-white font-semibold px-8 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105"
+                className="border-2 border-[#37648c] text-[#37648c] hover:bg-[#37648c] hover:text-white font-semibold px-4 sm:px-8 py-4 sm:py-6 text-base sm:text-lg rounded-xl transition-all duration-300 hover:scale-105 w-full sm:w-auto"
                 onClick={() => window.open('https://wa.me/5511999999999', '_blank')}
               >
                 <MessageCircle className="w-5 h-5 mr-2" />
@@ -86,7 +86,8 @@ const Hero = () => {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
                 src="https://images.unsplash.com/photo-1705077740388-cead7f5a528f"
-                alt="Beach Tennis"
+                alt="Quadra de beach tennis - VaiTerPlay sistema de agendamento"
+                loading="eager"
                 className="w-full h-[600px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>

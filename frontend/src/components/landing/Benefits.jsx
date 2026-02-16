@@ -5,7 +5,6 @@ import {
   Shield, 
   Users, 
   Star, 
-  Target,
   BarChart
 } from 'lucide-react';
 import { Button } from '../ui/button';
@@ -41,16 +40,11 @@ const Benefits = () => {
       icon: Users,
       title: 'Atendimento profissional',
       description: 'mesmo sem equipe grande'
-    },
-    {
-      icon: Target,
-      title: 'Gestão moderna',
-      description: 'com previsibilidade para crescer'
     }
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-[#37648c] to-[#2d5070] text-white relative overflow-hidden">
+    <section id="beneficios" className="py-20 bg-gradient-to-br from-[#37648c] to-[#2d5070] text-white relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -105,7 +99,7 @@ const Benefits = () => {
             </p>
             <Button 
               size="lg"
-              className="bg-[#f5c800] hover:bg-[#ddb200] text-gray-900 font-bold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+              className="bg-[#f5c800] hover:bg-[#ddb200] text-gray-900 font-bold px-4 sm:px-10 py-4 sm:py-6 text-base sm:text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl w-full sm:w-auto"
               onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Começar agora - É grátis

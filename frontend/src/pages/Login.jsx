@@ -5,6 +5,8 @@ import { Input } from '../components/ui/input';
 import { Label } from '../components/ui/label';
 import { useToast } from '../hooks/use-toast';
 import { Eye, EyeOff, Lock, Mail } from 'lucide-react';
+import logo from '../assets/Logos PNG - Vai Ter Play_Logotipo-02 (1).png';
+import loginImage from '../assets/23d74f35-26f6-49bd-9d7a-06996653420f (1).png';
 
 const Login = () => {
   const navigate = useNavigate();
@@ -58,19 +60,23 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 via-orange-50/30 to-blue-50/30 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-      {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-[0.03]">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23000000' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-        }}></div>
+    <div className="min-h-screen flex">
+      {/* Image Section - 2/3 */}
+      <div className="hidden lg:block lg:w-2/3 relative overflow-hidden">
+        <img 
+          src={loginImage}
+          alt="Área de login VaiTerPlay - Sistema de agendamento de quadras"
+          className="w-full h-full object-cover"
+        />
       </div>
 
-      <div className="max-w-md w-full space-y-8 relative z-10">
+      {/* Login Form Section - 1/3 */}
+      <div className="w-full lg:w-1/3 flex items-center justify-center bg-gradient-to-br from-gray-50 via-orange-50/30 to-blue-50/30 py-12 px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-md space-y-8">
         {/* Logo */}
         <div className="text-center">
           <img 
-            src="https://customer-assets.emergentagent.com/job_gestao-quadras/artifacts/vrn6d2j7_Logos%20PNG%20-%20Vai%20Ter%20Play_Logotipo-02%20%281%29.png"
+            src={logo}
             alt="VaiTerPlay"
             className="h-16 w-auto mx-auto mb-6"
           />
@@ -196,6 +202,7 @@ const Login = () => {
               Solicite uma demonstração
             </a>
           </p>
+        </div>
         </div>
       </div>
     </div>

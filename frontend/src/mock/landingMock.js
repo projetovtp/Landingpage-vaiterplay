@@ -52,7 +52,7 @@ export const faqData = [
   {
     id: 5,
     question: "Isso substitui planilhas e caderno?",
-    answer: "Sim. O VTP centraliza agenda, clientes e operação em um único sistema."
+    answer: "Sim. O VaiTerPlay centraliza agenda, clientes e operação em um único sistema."
   },
   {
     id: 6,

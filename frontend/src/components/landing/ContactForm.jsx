@@ -78,11 +78,11 @@ const ContactForm = () => {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-              Quer ver o VTP funcionando na{' '}
+              Quer ver o VaiTerPlay funcionando na{' '}
               <span className="text-[#f5c800]">sua quadra</span>?
             </h2>
             <p className="text-xl text-white/90">
-              Deixe seus dados e a gente te chama no WhatsApp para apresentar o sistema, tirar dúvidas e te mostrar como o VTP melhora a operação no dia a dia.
+              Deixe seus dados e a gente te chama no WhatsApp para apresentar o sistema, tirar dúvidas e te mostrar como o VaiTerPlay melhora a operação no dia a dia.
             </p>
           </div>
 
@@ -99,7 +99,7 @@ const ContactForm = () => {
                     type="text"
                     value={formData.nome}
                     onChange={handleChange}
-                    placeholder="Seu nome completo"
+                    placeholder="Digite seu nome"
                     className="bg-white/20 border-white/30 text-white placeholder:text-white/60 focus:border-[#f5c800] focus:ring-[#f5c800] h-12"
                     required
                   />
@@ -115,7 +115,7 @@ const ContactForm = () => {
                     type="tel"
                     value={formData.whatsapp}
                     onChange={handleChange}
-                    placeholder="(11) 99999-9999"
+                    placeholder="Digite seu WhatsApp"
                     className="bg-white/20 border-white/30 text-white placeholder:text-white/60 focus:border-[#f5c800] focus:ring-[#f5c800] h-12"
                     required
                   />
@@ -131,7 +131,7 @@ const ContactForm = () => {
                     type="text"
                     value={formData.nomeQuadra}
                     onChange={handleChange}
-                    placeholder="Arena Exemplo"
+                    placeholder="Digite o nome da quadra"
                     className="bg-white/20 border-white/30 text-white placeholder:text-white/60 focus:border-[#f5c800] focus:ring-[#f5c800] h-12"
                     required
                   />
@@ -147,7 +147,7 @@ const ContactForm = () => {
                     type="text"
                     value={formData.cidade}
                     onChange={handleChange}
-                    placeholder="São Paulo - SP"
+                    placeholder="Digite sua cidade"
                     className="bg-white/20 border-white/30 text-white placeholder:text-white/60 focus:border-[#f5c800] focus:ring-[#f5c800] h-12"
                     required
                   />

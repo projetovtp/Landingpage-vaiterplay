@@ -1,6 +1,8 @@
 import React from 'react';
 import { MessageCircle, LayoutDashboard, Zap } from 'lucide-react';
 import { Button } from '../ui/button';
+import celularImage from '../../assets/CELULAR (2).png';
+import painelImage from '../../assets/Design sem nome (6).png';
 
 const HowItWorks = () => {
   const steps = [
@@ -9,24 +11,24 @@ const HowItWorks = () => {
       icon: MessageCircle,
       title: 'WhatsApp da quadra',
       description: 'O cliente agenda direto com o WhatsApp da sua quadra, sem baixar nada.',
-      image: 'https://images.unsplash.com/photo-1614680376408-81e91ffe3db7',
-      color: '#ff8219'
+      image: celularImage,
+      color: '#f5c800'
     },
     {
       number: '02',
       icon: LayoutDashboard,
       title: 'Painel de gestão',
       description: 'Você controla tudo em um painel: agenda por quadra, dados do cliente, histórico e status de pagamento.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71',
+      image: painelImage,
       color: '#37648c'
     },
     {
       number: '03',
       icon: Zap,
       title: 'Automação de atendimento',
-      description: 'O VTP automatiza respostas rápidas e organiza o atendimento para sua equipe ganhar tempo e consistência.',
+      description: 'O VaiTerPlay automatiza respostas rápidas e organiza o atendimento para sua equipe ganhar tempo e consistência.',
       image: 'https://images.unsplash.com/photo-1631490238089-dd6f432133be',
-      color: '#f5c800'
+      color: '#ff8219'
     }
   ];
 
@@ -36,9 +38,9 @@ const HowItWorks = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Um fluxo simples:{' '}
-            <span className="text-[#ff8219]">WhatsApp</span> →{' '}
+            <span className="text-[#f5c800]">WhatsApp</span> →{' '}
             <span className="text-[#37648c]">Sistema</span> →{' '}
-            <span className="text-[#f5c800]">Operação redonda</span>
+            <span className="text-[#ff8219]">Operação redonda</span>
           </h2>
         </div>
 
@@ -85,13 +87,10 @@ const HowItWorks = () => {
                   <div className="relative rounded-2xl overflow-hidden shadow-2xl group">
                     <img 
                       src={step.image}
-                      alt={step.title}
+                      alt={`${step.title} - ${step.description} - VaiTerPlay sistema de agendamento`}
+                      loading="lazy"
                       className="w-full h-[400px] object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div 
-                      className="absolute inset-0 opacity-10 transition-opacity duration-500 group-hover:opacity-20"
-                      style={{ background: `linear-gradient(135deg, ${step.color}, transparent)` }}
-                    ></div>
                   </div>
                 </div>
               </div>
@@ -106,7 +105,7 @@ const HowItWorks = () => {
           </p>
           <Button 
             size="lg"
-            className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-4 sm:px-10 py-4 sm:py-6 text-base sm:text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl w-full sm:w-auto"
             onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
           >
             Solicitar demonstração gratuita

@@ -27,7 +27,7 @@ const Problem = () => {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section id="desafios" className="py-20 bg-white">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
@@ -47,14 +47,14 @@ const Problem = () => {
                 key={index}
                 className="group relative bg-gradient-to-br from-gray-50 to-white p-8 rounded-2xl border-2 border-gray-100 hover:border-gray-200 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
               >
-                <div className="flex items-start space-x-4">
+                <div className="flex items-center space-x-4">
                   <div 
                     className="flex-shrink-0 p-3 rounded-xl transition-transform duration-300 group-hover:scale-110"
                     style={{ backgroundColor: `${problem.color}15` }}
                   >
                     <Icon className="w-7 h-7" style={{ color: problem.color }} />
                   </div>
-                  <div>
+                  <div className="flex-1">
                     <h3 className="text-lg font-semibold text-gray-900 leading-snug">
                       {problem.title}
                     </h3>
@@ -69,13 +69,13 @@ const Problem = () => {
         <div className="text-center mt-12">
           <Button 
             size="lg"
-            className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            className="bg-[#ff8219] hover:bg-[#e67415] text-white font-semibold px-4 sm:px-10 py-4 sm:py-6 text-base sm:text-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl w-full sm:w-auto"
             onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
           >
             Quero uma solução para isso
           </Button>
           <p className="mt-4 text-sm text-gray-500">
-            Veja como o VTP resolve esses problemas
+            Veja como o VaiTerPlay resolve esses problemas
           </p>
         </div>
       </div>

@@ -17,49 +17,49 @@ const Features = () => {
     {
       icon: MessageCircle,
       title: 'Agendamento pelo WhatsApp',
-      description: 'com o próprio número da quadra',
+      description: 'Com o próprio número da quadra',
       color: '#ff8219'
     },
     {
       icon: LayoutDashboard,
-      title: 'Gestão completa de reservas',
-      description: 'em um painel simples',
+      title: 'Gestão total dos agendamentos',
+      description: 'Em um painel fácil de usar',
       color: '#37648c'
     },
     {
       icon: Grid3x3,
-      title: 'Separação por quadra',
-      description: 'ideal para arenas e complexos',
+      title: 'Organização por quadra',
+      description: 'Perfeito para arenas e centros esportivos',
       color: '#f5c800'
     },
     {
       icon: Users,
       title: 'Controle de clientes',
-      description: 'nome, telefone, histórico',
+      description: 'Nome, telefone e histórico',
       color: '#ff8219'
     },
     {
       icon: DollarSign,
       title: 'Controle de pagamentos',
-      description: 'online ou na quadra - você escolhe',
+      description: 'Online ou na quadra — você escolhe',
       color: '#37648c'
     },
     {
       icon: Zap,
-      title: 'Automação de atendimento',
-      description: 'para respostas rápidas',
+      title: 'Atendimento automatizado',
+      description: 'O cliente agenda a quadra direto, sem precisar falar com atendente',
       color: '#f5c800'
     },
     {
       icon: Eye,
-      title: 'Visão clara da operação',
-      description: 'o que importa no dia',
+      title: 'Visão completa da operação',
+      description: 'Tudo o que você precisa acompanhar no dia a dia',
       color: '#ff8219'
     },
     {
       icon: FileText,
-      title: 'Operação sem planilhas',
-      description: 'e sem retrabalho',
+      title: 'Gestão sem planilhas',
+      description: 'Mais agilidade e menos retrabalho',
       color: '#37648c'
     }
   ];
@@ -112,10 +112,10 @@ const Features = () => {
           <Button 
             size="lg"
             variant="outline"
-            className="border-2 border-[#ff8219] text-[#ff8219] hover:bg-[#ff8219] hover:text-white font-semibold px-10 py-6 text-lg rounded-xl transition-all duration-300 hover:scale-105"
+            className="border-2 border-[#ff8219] text-[#ff8219] hover:bg-[#ff8219] hover:text-white font-semibold px-4 sm:px-10 py-4 sm:py-6 text-base sm:text-lg rounded-xl transition-all duration-300 hover:scale-105 w-full sm:w-auto"
             onClick={() => document.getElementById('contato')?.scrollIntoView({ behavior: 'smooth' })}
           >
-            Ver o VTP em ação
+            Ver o VaiTerPlay em ação
           </Button>
         </div>
       </div>

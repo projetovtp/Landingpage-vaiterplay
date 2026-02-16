@@ -15,15 +15,17 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <Hero />
-      <Problem />
-      <HowItWorks />
-      <Features />
-      <Benefits />
-      <Pricing />
-      <TargetAudience />
-      <FAQ />
-      <ContactForm />
+      <main>
+        <Hero />
+        <Problem />
+        <HowItWorks />
+        <Features />
+        <Benefits />
+        <Pricing />
+        <TargetAudience />
+        <FAQ />
+        <ContactForm />
+      </main>
       <Footer />
     </div>
   );

@@ -2,17 +2,38 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Menu, X, LogIn } from 'lucide-react';
 import { Button } from '../ui/button';
+import logo from '../../assets/Logos PNG - Vai Ter Play_Logotipo-03 (4).png';
 
 const Header = () => {
   const navigate = useNavigate();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState('');
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+      const scrollY = window.scrollY;
+      setIsScrolled(scrollY > 20);
+      
+      // Detect active section
+      const sections = ['desafios', 'como-funciona', 'funcionalidades', 'beneficios', 'preco', 'faq', 'contato'];
+      const scrollPosition = scrollY + 100;
+      
+      for (let i = sections.length - 1; i >= 0; i--) {
+        const section = document.getElementById(sections[i]);
+        if (section && section.offsetTop <= scrollPosition) {
+          setActiveSection(sections[i]);
+          break;
+        }
+      }
+      
+      // If at top, clear active section
+      if (scrollY < 100) {
+        setActiveSection('');
+      }
     };
     window.addEventListener('scroll', handleScroll);
+    handleScroll(); // Check on mount
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -20,15 +41,17 @@ const Header = () => {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
-      setIsMobileMenuOpen(false);
     }
+    setIsMobileMenuOpen(false);
   };
 
   const navLinks = [
+    { label: 'Desafios', id: 'desafios' },
     { label: 'Como funciona', id: 'como-funciona' },
     { label: 'Funcionalidades', id: 'funcionalidades' },
+    { label: 'Benefícios', id: 'beneficios' },
     { label: 'Preço', id: 'preco' },
-    { label: 'FAQ', id: 'faq' },
+    { label: 'Dúvidas', id: 'faq' },
     { label: 'Contato', id: 'contato' }
   ];
 
@@ -43,23 +66,34 @@ const Header = () => {
           {/* Logo */}
           <div className="flex-shrink-0 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
             <img 
-              src="https://customer-assets.emergentagent.com/job_gestao-quadras/artifacts/vrn6d2j7_Logos%20PNG%20-%20Vai%20Ter%20Play_Logotipo-02%20%281%29.png"
-              alt="VaiTerPlay"
-              className="h-12 w-auto"
+              src={logo}
+              alt="VaiTerPlay - Sistema de agendamento de quadras"
+              className="h-20 w-auto"
             />
           </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center space-x-6">
-            {navLinks.map((link) => (
-              <button
-                key={link.id}
-                onClick={() => scrollToSection(link.id)}
-                className="text-gray-700 hover:text-[#ff8219] font-medium transition-colors duration-200 text-sm"
-              >
-                {link.label}
-              </button>
-            ))}
+            {navLinks.map((link) => {
+              const isActive = activeSection === link.id;
+              
+              return (
+                <button
+                  key={link.id}
+                  onClick={() => scrollToSection(link.id)}
+                  className={`relative font-medium transition-all duration-200 text-sm whitespace-nowrap px-3 py-2 rounded-lg ${
+                    isActive
+                      ? 'text-[#ff8219] font-semibold'
+                      : 'text-gray-700 hover:text-[#ff8219] hover:bg-[#ff8219]/5'
+                  }`}
+                >
+                  {link.label}
+                  {isActive && (
+                    <span className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-1 h-1 bg-[#ff8219] rounded-full"></span>
+                  )}
+                </button>
+              );
+            })}
           </nav>
 
           {/* CTA Buttons - Desktop */}
@@ -96,16 +130,24 @@ const Header = () => {
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
           <div className="lg:hidden pb-6 animate-in slide-in-from-top duration-300">
-            <nav className="flex flex-col space-y-4">
-              {navLinks.map((link) => (
-                <button
-                  key={link.id}
-                  onClick={() => scrollToSection(link.id)}
-                  className="text-gray-700 hover:text-[#ff8219] font-medium transition-colors duration-200 text-left"
-                >
-                  {link.label}
-                </button>
-              ))}
+            <nav className="flex flex-col space-y-2">
+              {navLinks.map((link) => {
+                const isActive = activeSection === link.id;
+                
+                return (
+                  <button
+                    key={link.id}
+                    onClick={() => scrollToSection(link.id)}
+                    className={`text-left font-medium transition-all duration-200 px-4 py-2 rounded-lg ${
+                      isActive
+                        ? 'text-[#ff8219] font-semibold bg-[#ff8219]/10'
+                        : 'text-gray-700 hover:text-[#ff8219] hover:bg-gray-50'
+                    }`}
+                  >
+                    {link.label}
+                  </button>
+                );
+              })}
               <div className="pt-2 space-y-3">
                 <Button 
                   variant="outline"
