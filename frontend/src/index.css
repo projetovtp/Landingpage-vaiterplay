@@ -113,3 +113,49 @@ code {
         border-bottom-color: inherit;
     }
 }
+
+
+/* VaiTerPlay Custom Styles */
+* {
+    scroll-behavior: smooth;
+}
+
+/* Remove default text-align center */
+.App {
+    text-align: left;
+}
+
+/* Smooth transitions for interactive elements (excluding transforms) */
+button,
+a,
+input,
+textarea {
+    transition-property: color, background-color, border-color, opacity, box-shadow;
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out;
+}
+
+/* Custom selection color */
+::selection {
+    background-color: #ff8219;
+    color: white;
+}
+
+/* Hide scrollbar for smooth appearance while maintaining functionality */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff8219;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #e67415;
+}
+
