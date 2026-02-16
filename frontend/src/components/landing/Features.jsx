@@ -39,7 +39,7 @@ const Features = () => {
     {
       icon: DollarSign,
       title: 'Controle de pagamentos',
-      description: 'pago/pendente + organização',
+      description: 'online ou na quadra - você escolhe',
       color: '#37648c'
     },
     {

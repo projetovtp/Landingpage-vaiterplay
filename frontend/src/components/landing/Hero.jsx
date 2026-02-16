@@ -46,6 +46,7 @@ const Hero = () => {
               {[
                 'Reservas com o número oficial da quadra no WhatsApp',
                 'Painel simples para agenda, clientes e pagamentos',
+                'Cliente paga online ou presencial na quadra (flexibilidade total)',
                 'Respostas automáticas para não perder clientes por falta de resposta'
               ].map((benefit, index) => (
                 <div key={index} className="flex items-start space-x-3">

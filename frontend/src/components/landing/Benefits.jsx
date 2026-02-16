@@ -29,7 +29,7 @@ const Benefits = () => {
     {
       icon: BarChart,
       title: 'Organização financeira clara',
-      description: 'Controle completo de pagamentos e pendências'
+      description: 'Controle pagamentos online e presenciais em um só lugar'
     },
     {
       icon: Star,

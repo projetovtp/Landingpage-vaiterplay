@@ -18,6 +18,23 @@ const Pricing = () => {
         </div>
 
         <div className="max-w-5xl mx-auto">
+          {/* Payment Flexibility Banner */}
+          <div className="bg-gradient-to-r from-[#37648c]/10 via-[#f5c800]/10 to-[#ff8219]/10 border-2 border-[#ff8219]/20 rounded-2xl p-6 mb-10">
+            <div className="flex items-start space-x-4">
+              <div className="flex-shrink-0 p-3 bg-[#ff8219] rounded-xl">
+                <DollarSign className="w-6 h-6 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Flexibilidade Total de Pagamento
+                </h3>
+                <p className="text-gray-700 leading-relaxed">
+                  Seus clientes podem <strong>pagar online no momento da reserva</strong> ou escolher <strong>pagar presencialmente na quadra</strong>. O sistema marca como "pendente" e você controla tudo pelo painel. Máxima flexibilidade para o cliente e organização para você.
+                </p>
+              </div>
+            </div>
+          </div>
+
           <div className="grid md:grid-cols-2 gap-8">
             {/* Reservas Offline */}
             <div className="group relative bg-gradient-to-br from-orange-50 to-white p-10 rounded-3xl border-2 border-orange-100 hover:border-[#ff8219] transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
@@ -44,6 +61,7 @@ const Pricing = () => {
                 {[
                   'Sem mensalidade fixa',
                   'Pague apenas pelo que usar',
+                  'Aceita pagamento presencial',
                   'Sem limite de usuários',
                   'Suporte incluído'
                 ].map((item, index) => (
@@ -80,6 +98,7 @@ const Pricing = () => {
                 {[
                   'Automação completa',
                   'Cliente agenda direto',
+                  'Pagamento online integrado',
                   'Reduz trabalho da equipe',
                   'Aumenta taxa de ocupação'
                 ].map((item, index) => (
