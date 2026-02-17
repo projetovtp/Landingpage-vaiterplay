@@ -1,6 +1,7 @@
 import React from 'react';
 import { Button } from '../ui/button';
 import { MessageCircle, Play, CheckCircle } from 'lucide-react';
+import cestoBolinhaImage from '../../assets/cesto-bolinha.png';
 
 const Hero = () => {
   const scrollToContact = () => {
@@ -85,7 +86,7 @@ const Hero = () => {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1705077740388-cead7f5a528f"
+                src={cestoBolinhaImage}
                 alt="Quadra de beach tennis - VaiTerPlay sistema de agendamento"
                 loading="eager"
                 className="w-full h-[600px] object-cover"
